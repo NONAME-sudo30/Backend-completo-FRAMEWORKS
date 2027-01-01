@@ -8,4 +8,4 @@ __pycache__/
 # Variables de entorno
 .env
 
-# Configuración local de VS Code
+# Configuración local de VS Codepython -m pip freeze > requirements.txt

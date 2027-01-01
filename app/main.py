@@ -1,20 +1,5 @@
 from fastapi import FastAPI
-
-app = FastAPI()
-
-@app.get("/health")
-def health():
-    return {"status": "ok"}
-    @app.get("/version")
-def version():
-    return {"version": "1.0.0"}
-
-
-@app.get("/ping")
-def ping():
-    return {"message": "pong"}
-    from fastapi import FastAPI
-from app.routers import system
+from app.routers import system, tasks
 
 app = FastAPI(
     title="Taskflow API",
@@ -23,3 +8,4 @@ app = FastAPI(
 )
 
 app.include_router(system.router)
+app.include_router(tasks.router)
